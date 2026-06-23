@@ -1,0 +1,113 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #eef2ff;
+}
+
+.container {
+  width: min(680px, 92vw);
+  margin: 40px auto;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+}
+
+input[type='text'],
+input[type='email'],
+input[type='password'] {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4338ca;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+button.danger {
+  background: #dc2626;
+  margin-left: 8px;
+}
+
+button.danger:hover {
+  background: #b91c1c;
+}
+
+button.logout-btn {
+  background: #6b7280;
+  margin: 0;
+}
+
+button.logout-btn:hover {
+  background: #4b5563;
+}
+
+.error {
+  margin-top: 16px;
+  color: #b91c1c;
+}
+
+.success {
+  margin-top: 16px;
+  color: #059669;
+  font-weight: 600;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tabs button {
+  flex: 1;
+  background: #e0e7ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.tabs button.active {
+  background: #4338ca;
+  color: white;
+}
+
+.flags-list {
+  margin-top: 24px;
+}
+
+.flag-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 12px;
+  border-radius: 12px;
+  margin-top: 12px;
+  align-items: center;
+}
